@@ -1,0 +1,45 @@
+ODU LIVE HALF-TIME SCORE OVERLAY - TEST BUILD
+
+This add-on reuses the installed Match Story renderer to show the La Liga
+club names and the real half-time score. It does not initialize another
+DirectX hook or replace the renderer or halftime video.
+
+SCORE OVERLAY TEST - PLAYBACK WITHOUT THE PROBE IS NOW CONFIRMED
+
+1. Close the game and Sider. Copy odu_live_ht_score_overlay.lua to
+   SiderAddons\\modules.
+2. Add this line after odu_match_story.lua in sider.ini:
+
+   lua.module = "odu_live_ht_score_overlay.lua"
+
+   Leave odu_story_video_probe.lua disabled.
+3. Keep odu_match_flow_test.lua and the Goal Rush multi-league bridge
+   enabled; the overlay reads their halftime snapshot and La Liga fixture.
+4. The Match Story form card must have appeared earlier in the match so
+   its existing renderer is initialized.
+5. At halftime, the module requests a compact card for 20 seconds. The
+   card uses club badges when available and shows the actual score. If
+   the second half starts early, it shortens the request to one second.
+6. Do not press F10. Record from the halftime menu through the pundits
+   and second-half kickoff, then send the recording and Sider log.
+
+WHAT THIS TEST CHECKS
+
+The card should show both actual club names and HALF-TIME SCORE: H - A.
+Check that this matches the game's halftime score, including a 0-0 draw.
+This is a renderer visibility test, not the final lower-third design:
+the reused card still includes MATCH STORY / FORM BUILDING labels and
+may appear before the pundits. Note when it appears and disappears.
+The bottom ODU box baked into the video remains unchanged in this test.
+
+ROLLBACK
+
+Close the game and Sider, then remove or comment out only:
+
+   lua.module = "odu_live_ht_score_overlay.lua"
+
+No other files need to be changed.
+
+The score card request is logged, but a successful request alone does not
+prove that it appeared over the pundit video. This test build has not yet
+been verified in-game.
