@@ -1,127 +1,114 @@
 ODU MATCHDAY LIVE 2.0
-A Broadcast Immersion Package for SP Football Life 2027 and PES 2021
+For SP Football Life 2027 and PES 2021
 
 ODU MATCHDAY LIVE
 Because Your Match Isn't The Only Match Happening
 
 Created by: ODUGAMES
 
-RELEASE DRAFT: Check the final package contents and test each installation
-option before publishing. The exact studio-only and pundit-only dependencies
-and configuration have not yet been verified on a clean installation.
 
-
-START HERE - PICK WHAT YOU WANT TO INSTALL
+START HERE - CHOOSE WHAT TO INSTALL
 ==============================================================================
 
-OPTION 1 - COMPLETE ODU MATCHDAY LIVE 2.0
-Install the full package for all ODU features: Goal Rush, league tables,
-manager cards, goal-scorer cards, Matchday Chronicle, Match Story/form
-cards, studio loading pictures, and halftime/full-time pundit videos.
+OPTION A - COMPLETE ODU MATCHDAY LIVE 2.0
+For new users or anyone who wants all 2.0 features.
 
-OPTION 2 - STUDIO INTRO ONLY
-Install only the studio loading picture feature. This requires a working
-Sider/IntroServer setup. It does not install pundit videos or the full
-Match Story/Goal Rush package.
+OPTION B - MATCH STORY / FORM CARD ONLY
+For existing ODU users who want the form card and its recorded match history.
 
-OPTION 3 - PUNDIT VIDEOS ONLY
-Install only the halftime/full-time pundit videos and their live score
-cards. This requires the existing ODU match-flow module and a compatible
-IntroServer V2 setup. It does not install the studio loading pictures.
+OPTION C - PUNDIT VIDEOS ONLY
+For existing ODU users who want halftime/full-time pundit videos and score
+cards.
 
-OPTION 4 - STUDIO INTRO AND PUNDIT VIDEOS
-Install the files from both Option 2 and Option 3. Follow both sets of
-instructions, but add each Sider module line only once.
+OPTION D - STUDIO INTRO ONLY
+For existing ODU users who want the studio picture and league music before
+the stadium intro.
 
-New users who want all the features should choose Option 1. Existing ODU
-users who only want one or both video features can choose Options 2-4.
+You can combine Options B, C and D. When combining them, install the files
+from each selected option and add shared sider.ini lines only once.
 
 
-IMPORTANT BEFORE INSTALLING
+IMPORTANT
 ==============================================================================
 
-1. Close the game and Sider.
-2. Back up sider.ini and any files this README says you will replace.
-3. Merge folders into SiderAddons. Do not delete unrelated files.
-4. Do not replace your whole sider.ini. Add only missing module lines.
-5. Keep existing table saves and Chronicle history unless you are
-   intentionally starting a new season.
+Close the game and Sider before installing. Back up sider.ini, any files
+you replace, your league table/story saves and Chronicle history.
+
+Merge the supplied folders into SiderAddons. Do not replace your whole
+sider.ini. Add only missing module lines.
 
 
-OPTION 1 - COMPLETE ODU MATCHDAY LIVE 2.0
+WHAT'S IN 2.0
 ==============================================================================
 
-WHAT THE COMPLETE PACKAGE DOES
-
-GOAL RUSH LIVE
-Broadcast-style updates from simulated matches, including goals, red
-cards, VAR decisions, missed penalties, injuries and halftime/full-time
-reports.
+GOAL RUSH
+Broadcast-style updates from simulated matches: goals, red cards, VAR,
+missed penalties, injuries and halftime/full-time reports.
 
 LEAGUE TABLES AND MANAGER CARDS
-Domestic league tables and manager cards for the Premier League, La Liga,
-Serie A, Bundesliga and Ligue 1.
+The Premier League, La Liga, Serie A, Bundesliga and Ligue 1 have
+league-themed manager cards and simulated tables.
 
-For La Liga, Serie A, Bundesliga and Ligue 1, the table appears at kickoff,
+TABLE-FREQUENCY ADJUSTMENT
+For La Liga, Serie A, Bundesliga and Ligue 1, the table is shown at kickoff,
 when either team in your match scores, at halftime and at full-time.
-Simulated results update the standings in the background without showing
-a table after every simulated goal. Premier League table timing is separate.
+Simulated match results still update standings in the background, but a
+Goal Rush goal in another simulated match does not trigger a table popup.
+Premier League table timing is separate.
 
 GOAL-SCORER CARDS
-Cards show the scorer, club, goal minute and confirmed match goal count,
-with available club badges and player portraits. Champions League and
-Europa League goal-scorer designs are included. European simulated tables
-remain disabled. Own-goal cards are not supported.
+Displays the scorer, club, goal minute and confirmed match goal count, with
+available club badges and player portraits. Champions League and Europa
+League goal-scorer designs are included. European simulated tables are
+disabled by default. Own-goal cards are not supported.
 
 MATCHDAY CHRONICLE
-Records matches you play. The updated version waits for the match-flow
-final signal instead of automatically saving at 90 minutes. Existing
-history is preserved. Cup endings, extra time and penalties have not all
-been verified.
+Records matches you play and builds club history. The updated version waits
+for the match-flow final signal rather than recording automatically at
+90 minutes. Cup endings, extra time and penalties have not all been
+verified.
 
-MATCH STORY / FORM CARDS
-Shows recent form and previous-meeting information with league-themed
-graphics, competition logos and available club badges. Domestic form uses
-results recorded by the updated table engines. Existing table saves do not
-contain old individual scores, so new story data builds as matchdays are
-recorded.
+MATCH STORY / FORM CARD
+Displays recent form and previous-meeting information with league logos and
+available club badges. Domestic form uses played and simulated results
+recorded by the table engines. Existing table saves do not contain old
+individual scores, so new story data builds as matchdays are recorded.
+Generated last-meeting scores are illustrative and do not change tables or
+Chronicle history.
 
-If there is no recorded meeting, a generated "last meeting" score may be
-shown. It is illustrative and does not change the table or Chronicle
-history.
+STUDIO INTRO
+Shows a league-themed studio picture, fixture names, available club badges
+and league music before the stadium intro for the five domestic leagues.
 
-STUDIO LOADING PICTURES
-League-themed studio pictures for the five supported domestic leagues.
-The picture shows fixture names and available badges, then gives way to
-the stadium intro. Timing can depend on the IntroServer setup.
-
-PUNDIT VIDEOS AND LIVE SCORE CARDS
-Random halftime and full-time pundit clips and score cards for the five
-domestic leagues. The score card shows the match score, names and available
-badges. The same video may play in consecutive matches. Some clips are
-intentionally muted.
+PUNDIT VIDEOS AND SCORE CARDS
+Random halftime and full-time pundit videos with actual score cards for the
+five domestic leagues. The same video may play in consecutive matches;
+some clips are intentionally muted.
 
 
-COMPLETE PACKAGE - FILES AND DESTINATIONS
+OPTION A - COMPLETE PACKAGE: FILES AND DESTINATIONS
+==============================================================================
 
-Copy the folders from the complete package into:
+Copy the package into:
 
 SP Football Life 2027\SiderAddons\
 
-The package should contain the following components. Keep the folder
-structure shown in the ZIP:
+MODULES
 
 SiderAddons\modules\
   odu_match_flow_test.lua
   goal_rush_multileague.lua
   goal_rush_broadcast_v6_1_bridge.lua
-  matchday_chronicle_v1_3_bridge.lua
-  odu_goal_scorer.lua
-  halftime_manager_auto_v2_1_period_grace.lua
-  fulltime_manager_auto_v1_9_five_second_grace.lua
+  goal_rush_broadcast_v6_1_bridge.ini
   goal_rush_table_engine.lua
   goal_rush_epl_table_bridge.lua
+  halftime_manager_auto_v2_1_period_grace.lua
+  fulltime_manager_auto_v1_9_five_second_grace.lua
+  matchday_chronicle_v1_3_bridge.lua
+  matchday_chronicle_v1_3_bridge.ini
+  odu_goal_scorer.lua
   odu_match_story.lua
+  odu_match_story.ini
   odu_pre_match_intro.lua
   odu_live_ht_score_overlay.lua
   odu_live_ft_score_overlay.lua
@@ -130,189 +117,209 @@ SiderAddons\modules\IntroServer\
   competition_coverage.lua
   ExhibitionResolver.lua
   MenuIntro_V2.lua
+  Pre_MatchIntro_V2.lua
   Replay_V2.lua
   ReplayEnd_V2.lua
-  Pre_MatchIntro_V2.lua
+
+The package may also contain AwardDay_V2.lua. Include and enable it only if
+you use the Award Day feature.
+
+CONTENT
 
 SiderAddons\content\goalrush\
   goalrush_dx.dll
   config.ini
-  logos\
+  odu_europe_tables.ini
   epl_badges\
   league_badges\
+  logos\
   halftime\
-  Include any other artwork supplied by the release.
-  Do not include personal table-save files.
+
+The halftime folder contains card artwork used by Goal Rush. Do not include
+the helper .bat/.ps1 patch scripts unless you specifically intend to
+distribute those tools.
 
 SiderAddons\content\odu_goal_scorer\
   odu_scorer_dx.dll
   backgrounds\
   club_badges\
+  logos\
 
 SiderAddons\content\odu_story\
   story_card_dx.dll
   odu_pundit_score_dx.dll
-  competition logos and other Match Story artwork
+  logos\
 
 SiderAddons\content\odu_pre_match_intro\
-  The studio background images supplied by the release
+  bundesliga.png
+  laliga.png
+  ligue_1.png
+  premier_league.png
+  serie_a.png
+  music\
+    bundesliga.mp3
+    laliga.mp3
+    ligue_1.mp3
+    premier_league.mp3
+    serie_a.mp3
+
+SiderAddons\content\matchday-chronicle\
+  Create an empty matches.txt if the user does not already have one.
+  Do not include your own matches.txt/history in the public download.
+
+LIVECPK VIDEOS
 
 SiderAddons\livecpk\IntroServer\movie\intro\
-  All halftime and full-time pundit USM video files
+  All halftime and full-time pundit .usm files supplied with the release.
 
-The package may also contain configuration files required by its modules.
-Copy those into the matching folder shown in the ZIP. Do not replace an
-existing configuration wholesale unless the release instructions tell you
-to.
+The filename in matchmovie.json must exactly match each .usm filename.
+
+DO NOT INCLUDE PERSONAL SAVES OR BACKUPS
+
+Do not put any of these in the public release:
+- *_slot_*.txt or *_story_slot_*.txt table/story saves
+- Your personal matches.txt
+- goalrush_dx_backup.dll or goalrush_dx_oldbackup.dll
+- Old test files or personal logs
+
+European tables are disabled by default in odu_europe_tables.ini. Keep:
+
+champions_league = 0
+europa_league = 0
 
 
-COMPLETE PACKAGE - INSTALLATION
+OPTION A - COMPLETE PACKAGE: INSTALLATION
+==============================================================================
 
-STEP 1 - BACK UP
-Close the game and Sider. Back up:
-- SiderAddons\sider.ini
-- Existing ODU modules and content
-- SiderAddons\content\IntroServer\matchmovie.json
-- League table and story-history files
-- SiderAddons\content\matchday-chronicle\matches.txt
+1. Close the game and Sider.
+2. Back up sider.ini, existing ODU files, IntroServer\matchmovie.json,
+   table/story saves and Chronicle matches.txt.
+3. Merge the package's modules, content and livecpk folders into
+   SiderAddons. Replace matching ODU release files.
+4. Ensure these settings are enabled in sider.ini:
 
-STEP 2 - COPY FILES
-Merge the package's modules, content and livecpk folders into
-SP Football Life 2027\SiderAddons\. Replace matching ODU release files
-when prompted. Keep unrelated files and saves.
+   livecpk.enabled = 1
+   match-stats.enabled = 1
+   lua.enabled = 1
+   luajit.ext.enabled = 1
 
-STEP 3 - CHECK SIDER SETTINGS
-Make sure these settings are enabled in sider.ini:
+5. Add the module lines below if missing. Do not duplicate existing lines.
 
-match-stats.enabled = 1
-luajit.ext.enabled = 1
+   lua.module = "odu_match_flow_test.lua"
+   lua.module = "goal_rush_multileague.lua"
+   lua.module = "goal_rush_broadcast_v6_1_bridge.lua"
+   lua.module = "matchday_chronicle_v1_3_bridge.lua"
+   lua.module = "odu_goal_scorer.lua"
+   lua.module = "halftime_manager_auto_v2_1_period_grace.lua"
+   lua.module = "fulltime_manager_auto_v1_9_five_second_grace.lua"
+   lua.module = "goal_rush_table_engine.lua"
+   lua.module = "goal_rush_epl_table_bridge.lua"
+   lua.module = "odu_match_story.lua"
+   lua.module = "odu_pre_match_intro.lua"
+   lua.module = "odu_live_ht_score_overlay.lua"
+   lua.module = "odu_live_ft_score_overlay.lua"
 
-STEP 4 - ADD MODULE LINES
-Add any missing lines below to sider.ini. Do not duplicate existing lines.
+   lua.module = "IntroServer\competition_coverage.lua"
+   lua.module = "IntroServer\ExhibitionResolver.lua"
+   lua.module = "IntroServer\MenuIntro_V2.lua"
+   lua.module = "IntroServer\Replay_V2.lua"
+   lua.module = "IntroServer\ReplayEnd_V2.lua"
+   lua.module = "IntroServer\Pre_MatchIntro_V2.lua"
 
-Core ODU modules:
-
-lua.module = "odu_match_flow_test.lua"
-lua.module = "goal_rush_multileague.lua"
-lua.module = "goal_rush_broadcast_v6_1_bridge.lua"
-lua.module = "matchday_chronicle_v1_3_bridge.lua"
-lua.module = "odu_goal_scorer.lua"
-lua.module = "halftime_manager_auto_v2_1_period_grace.lua"
-lua.module = "fulltime_manager_auto_v1_9_five_second_grace.lua"
-lua.module = "goal_rush_table_engine.lua"
-lua.module = "goal_rush_epl_table_bridge.lua"
-lua.module = "odu_match_story.lua"
-lua.module = "odu_live_ht_score_overlay.lua"
-lua.module = "odu_live_ft_score_overlay.lua"
-
-Studio and IntroServer modules:
-
-lua.module = "odu_pre_match_intro.lua"
-lua.module = "IntroServer\competition_coverage.lua"
-lua.module = "IntroServer\ExhibitionResolver.lua"
-lua.module = "IntroServer\MenuIntro_V2.lua"
-lua.module = "IntroServer\Replay_V2.lua"
-lua.module = "IntroServer\ReplayEnd_V2.lua"
-lua.module = "IntroServer\Pre_MatchIntro_V2.lua"
-
-Keep odu_match_flow_test.lua before the ODU modules that use its flow data.
+Keep odu_match_flow_test.lua before modules that use its match-flow data.
 Keep goal_rush_multileague.lua immediately before the Goal Rush bridge.
-Load IntroServer\competition_coverage.lua before the Replay V2 modules.
+Load IntroServer\competition_coverage.lua before Replay_V2.lua,
+ReplayEnd_V2.lua and Pre_MatchIntro_V2.lua.
 Keep CommonLib enabled for same-league exhibition detection.
 
-Do not load Replay.lua with Replay_V2.lua. Do not load ReplayEnd.lua with
-ReplayEnd_V2.lua. Leave old whistle guards, probes, diagnostics and the
-experimental voice module disabled.
+Do not load Replay.lua together with Replay_V2.lua, or ReplayEnd.lua
+together with ReplayEnd_V2.lua. Leave old whistle guards, probes,
+diagnostics and the experimental voice module disabled.
 
-STEP 5 - VIDEO CONFIGURATION
-Edit the existing file:
+6. Merge the release's video mappings into the existing:
 
-SiderAddons\content\IntroServer\matchmovie.json
+   SiderAddons\content\IntroServer\matchmovie.json
 
-Merge in the release's halftime ("ht") and full-time ("outro") mappings.
-Preserve existing pre-match ("pm") values and unrelated competitions.
-Each mapped filename must match a USM file in:
+   Keep existing "pm" values and unrelated competitions. Do not replace
+   the entire file. Competition IDs:
+   17 Premier League, 18 Serie A, 19 La Liga, 20 Ligue 1, 50 Bundesliga.
 
-SiderAddons\livecpk\IntroServer\movie\intro\
+7. Restart Sider and the game.
 
-Competition IDs:
-17 - Premier League
-18 - Serie A
-19 - La Liga
-20 - Ligue 1
-50 - Bundesliga
 
-STEP 6 - CHRONICLE HISTORY
-If it does not exist, create an empty file at:
+OPTION B - MATCH STORY / FORM CARD ONLY (EXISTING ODU USERS)
+==============================================================================
+
+COPY OR REPLACE:
+
+SiderAddons\modules\odu_match_story.lua
+SiderAddons\modules\odu_match_story.ini
+
+For domestic simulated form, also replace these with the 2.0 versions:
+
+SiderAddons\modules\goal_rush_multileague.lua
+SiderAddons\modules\goal_rush_table_engine.lua
+
+CONTENT:
+
+SiderAddons\content\odu_story\story_card_dx.dll
+SiderAddons\content\odu_story\logos\
+
+For club badges, keep the scorer identity module enabled and merge:
+
+SiderAddons\modules\odu_goal_scorer.lua
+SiderAddons\content\odu_goal_scorer\club_badges\
+
+Keep the existing Chronicle module and history file. The form card reads:
 
 SiderAddons\content\matchday-chronicle\matches.txt
 
-Keep an existing file to preserve your history.
+Add this line if missing:
+
+lua.module = "odu_match_story.lua"
+
+Do not distribute your own matches.txt or table/story save files.
 
 
-OPTION 2 - STUDIO INTRO ONLY
+OPTION C - PUNDIT VIDEOS ONLY (EXISTING ODU USERS)
 ==============================================================================
 
-This installs only the studio loading picture feature. It requires a
-working Sider and IntroServer installation.
-
-COPY THESE FILES:
-
-SiderAddons\modules\odu_pre_match_intro.lua
-SiderAddons\modules\IntroServer\competition_coverage.lua
-SiderAddons\modules\IntroServer\ExhibitionResolver.lua
-SiderAddons\modules\IntroServer\MenuIntro_V2.lua
-SiderAddons\modules\IntroServer\Pre_MatchIntro_V2.lua
-SiderAddons\content\odu_story\story_card_dx.dll
-SiderAddons\content\odu_pre_match_intro\
-  Copy the complete folder of studio background images.
-
-Keep your existing IntroServer files and setup. If you already have the
-listed IntroServer scripts, do not add duplicate sider.ini lines. Use the
-versions supplied with this feature if the package specifies replacements.
-
-ADD THESE LINES ONLY IF MISSING:
-
-lua.module = "odu_pre_match_intro.lua"
-lua.module = "IntroServer\competition_coverage.lua"
-lua.module = "IntroServer\ExhibitionResolver.lua"
-lua.module = "IntroServer\MenuIntro_V2.lua"
-lua.module = "IntroServer\Pre_MatchIntro_V2.lua"
-
-Put odu_pre_match_intro.lua and the coverage/resolver modules before
-IntroServer\Pre_MatchIntro_V2.lua. Preserve other IntroServer lines.
-
-This option does not install the pundit USM videos or their score overlays.
-
-
-OPTION 3 - PUNDIT VIDEOS ONLY
-==============================================================================
-
-This installs halftime/full-time pundit videos and their live score cards.
-It requires the ODU match-flow provider and a compatible IntroServer setup.
-
-COPY THESE FILES:
+MODULES:
 
 SiderAddons\modules\odu_live_ht_score_overlay.lua
 SiderAddons\modules\odu_live_ft_score_overlay.lua
 SiderAddons\modules\IntroServer\competition_coverage.lua
 SiderAddons\modules\IntroServer\Replay_V2.lua
 SiderAddons\modules\IntroServer\ReplayEnd_V2.lua
+
+CONTENT:
+
 SiderAddons\content\odu_story\odu_pundit_score_dx.dll
-SiderAddons\livecpk\IntroServer\movie\intro\
-  Copy every pundit USM supplied by the add-on into this folder.
 
-Keep the existing ODU modules:
+Keep the existing Goal Rush renderer at:
 
-SiderAddons\modules\odu_match_flow_test.lua
-SiderAddons\modules\goal_rush_multileague.lua
+SiderAddons\content\goalrush\goalrush_dx.dll
 
-The multi-league provider and the score renderer/score snapshot provider
-must remain enabled. Keep the existing scorer club badges in:
+Keep the existing match-flow and multi-league modules enabled. Club badges
+are read from:
 
 SiderAddons\content\odu_goal_scorer\club_badges\
 
-ADD THESE LINES ONLY IF MISSING:
+VIDEOS:
+
+Copy all supplied pundit .usm files into:
+
+SiderAddons\livecpk\IntroServer\movie\intro\
+
+CONFIGURATION:
+
+Merge the supplied halftime ("ht") and full-time ("outro") mappings into:
+
+SiderAddons\content\IntroServer\matchmovie.json
+
+Preserve "pm" and unrelated competition settings.
+
+Add these module lines if missing:
 
 lua.module = "IntroServer\competition_coverage.lua"
 lua.module = "IntroServer\Replay_V2.lua"
@@ -320,118 +327,142 @@ lua.module = "IntroServer\ReplayEnd_V2.lua"
 lua.module = "odu_live_ht_score_overlay.lua"
 lua.module = "odu_live_ft_score_overlay.lua"
 
-The match-flow module must load before the score-overlay modules.
-competition_coverage.lua must load before the Replay V2 modules.
-Do not load Replay.lua alongside Replay_V2.lua, or ReplayEnd.lua alongside
-ReplayEnd_V2.lua.
-
-MERGE VIDEO MAPPINGS:
-
-Edit the existing:
-
-SiderAddons\content\IntroServer\matchmovie.json
-
-Merge only the supplied "ht" and "outro" values for competition IDs 17,
-18, 19, 20 and 50. Keep "pm" values and all unrelated competitions.
-Use filenames that exactly match the USMs in the movie\intro folder.
-
-This option does not install the studio loading pictures.
+Load competition_coverage.lua before the Replay modules. Keep
+odu_match_flow_test.lua before the score overlays. Do not enable the old
+Replay.lua or ReplayEnd.lua at the same time as their V2 replacements.
 
 
-OPTION 4 - STUDIO INTRO AND PUNDIT VIDEOS
+OPTION D - STUDIO INTRO ONLY (EXISTING ODU USERS)
 ==============================================================================
 
-Install all files from both Option 2 and Option 3.
+MODULE:
 
-When both are installed:
-- Copy each file into the destination shown in its option.
-- Add each shared IntroServer module line only once.
-- Keep competition_coverage.lua before Replay_V2.lua and ReplayEnd_V2.lua.
-- Keep odu_pre_match_intro.lua above Pre_MatchIntro_V2.lua.
-- Keep odu_match_flow_test.lua before the score overlays.
-- Add all pundit USMs to SiderAddons\livecpk\IntroServer\movie\intro\.
-- Merge the video mappings into the existing matchmovie.json.
+SiderAddons\modules\odu_pre_match_intro.lua
+
+CONTENT:
+
+SiderAddons\content\odu_story\story_card_dx.dll
+SiderAddons\content\odu_pre_match_intro\
+  All five league PNG backgrounds and the music\ subfolder with five MP3s.
+
+The studio module uses the existing scorer module to find club badges.
+For names it reads SiderAddons\lineupcards_teams.cache when available and
+can also read the current game match data. Keep your lineupcards setup.
+
+Keep or install the IntroServer modules:
+
+SiderAddons\modules\IntroServer\competition_coverage.lua
+SiderAddons\modules\IntroServer\ExhibitionResolver.lua
+SiderAddons\modules\IntroServer\Pre_MatchIntro_V2.lua
+
+Add these lines if missing:
+
+lua.module = "odu_pre_match_intro.lua"
+lua.module = "IntroServer\competition_coverage.lua"
+lua.module = "IntroServer\ExhibitionResolver.lua"
+lua.module = "IntroServer\Pre_MatchIntro_V2.lua"
+
+Load odu_pre_match_intro.lua before Pre_MatchIntro_V2.lua. Keep
+competition_coverage.lua before Pre_MatchIntro_V2.lua. Preserve the rest
+of your IntroServer setup.
+
+This option does not install pundit videos.
+
+
+OPTIONS B, C AND D - INSTALLING MORE THAN ONE ADD-ON
+==============================================================================
+
+Copy files from every option you want. Merge shared folders. Add each
+module line only once, keeping the load order described above.
+
+For studio plus pundits, copy the studio backgrounds/music and the pundit
+USMs to their separate destinations. They are different files:
+
+Studio assets:
+SiderAddons\content\odu_pre_match_intro\
+
+Pundit videos:
+SiderAddons\livecpk\IntroServer\movie\intro\
 
 
 PLAYER PORTRAITS
 ==============================================================================
 
-Goal-scorer portraits are read from:
+Compatible player DDS portraits are read from:
 
 SiderAddons\livecpk\UML_Minifaces\common\render\symbol\player\
 
-You do not need a specific UML portrait pack. Compatible player DDS
-portraits from another pack can be copied into this location.
+You do not need a specific UML portrait pack. Compatible DDS files from
+another pack can be copied into this location. You may instead rename a
+compatible pack folder to UML_Minifaces and update its existing cpk.root
+line in sider.ini. Back up the original first.
 
-Alternatively, rename a compatible pack folder to UML_Minifaces and update
-its existing cpk.root line in sider.ini. Back up the original first, as
-other mods may depend on its old path.
-
-If a portrait is missing, a name-only card can still appear.
+If a portrait is missing, a name-only scorer card can still appear.
 
 
 TABLE AND STORY SAVES
 ==============================================================================
 
-Domestic table and story-history files are stored in:
+Table and domestic story-history saves are stored in:
 
 SiderAddons\content\goalrush\
 
-Keep each table file with its matching story-history file. For example:
+Keep each table file together with its matching story file, for example:
 
 laliga_slot_01.txt
 laliga_story_slot_01.txt
 
-To start a fresh season, close the game and Sider. Back up and rename or
-move both matching files. Restore both together when returning to the
-older season.
+To start a fresh season, close the game and Sider, then back up and rename
+or move both files. Restore both together when returning to the old season.
+Chronicle matches.txt is separate.
 
-Chronicle's matches.txt is separate. Resetting a table/story pair does not
-reset Chronicle history.
+Never include your personal saves in a public release.
 
 
 WHY MANAGER CARDS MAY APPEAR LATER
 ==============================================================================
 
 Manager cards and final table updates wait for the game's halftime or
-full-time presentation. A stoppage-time goal celebration can briefly
-resemble the end of a half. Waiting helps avoid showing cards or recording
-results too early.
-
-Timing can vary, and cards may be delayed or missed. Goal Rush roundups use
-separate timing.
+full-time presentation. A stoppage-time goal celebration can briefly look
+like the end of a half. Waiting helps avoid cards or results appearing too
+early. Timing can vary, and cards may be delayed or missed.
 
 
-IMPORTANT: SIMULATED MATCHES
+SIMULATED MATCHES
 ==============================================================================
 
-Goal Rush fixtures and tables are simulated for broadcast immersion.
-They do not change official Football Life results, standings or career
-progression.
+Goal Rush fixtures and tables are simulated for broadcast immersion. They
+do not change official game results, standings or career progression.
+Club names and IDs can vary between databases, so some badges/features may
+not be available for every club.
 
-Club names and IDs can vary between databases, so unrecognised clubs may
-not show every badge or feature.
+
+FILES NOT TO INCLUDE
+==============================================================================
+
+Do not include:
+- Personal matches.txt or any table/story *_slot_*.txt save files
+- goalrush_dx_backup.dll or goalrush_dx_oldbackup.dll
+- Old test modules, probes, logs or personal backups
+- odu_halftime_studio_test.lua or odu_studio_dx.dll; they are not used by
+  the current pre-match studio module
+- odu_story_history.lua; the current Match Story module does not load it
 
 
 ROLLBACK
 ==============================================================================
 
-Close the game and Sider. Restore the files and configuration backed up
-before installation.
-
-For a feature-only install, restore only the files you replaced and remove
-only newly added files belonging to that feature. Restore your backed-up
-matchmovie.json and sider.ini if needed.
-
-Keep each table save paired with its matching story-history file.
+Close the game and Sider. Restore the backed-up files and sider.ini.
+Restore the backed-up matchmovie.json if you changed its mappings.
+Remove only files newly added by the selected feature.
+Keep each table save paired with its matching story-history save.
 
 
 COMPATIBILITY
 ==============================================================================
 
 Tested on SP Football Life 2027. PES 2021 compatibility depends on the
-patch, database and installed Sider/IntroServer setup. Other configurations
-have not all been tested.
+patch, database and installed Sider/IntroServer setup.
 
 
 FINAL NOTE
