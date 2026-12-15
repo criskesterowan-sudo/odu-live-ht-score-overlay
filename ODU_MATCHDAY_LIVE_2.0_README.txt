@@ -236,13 +236,8 @@ Do not load Replay.lua together with Replay_V2.lua, or ReplayEnd.lua
 together with ReplayEnd_V2.lua. Leave old whistle guards, probes,
 diagnostics and the experimental voice module disabled.
 
-6. Merge the release's video mappings into the existing:
-
-   SiderAddons\content\IntroServer\matchmovie.json
-
-   Keep existing "pm" values and unrelated competitions. Do not replace
-   the entire file. Competition IDs:
-   17 Premier League, 18 Serie A, 19 La Liga, 20 Ligue 1, 50 Bundesliga.
+6. Follow the section "PUNDIT VIDEO SETTINGS - STEP BY STEP" below to
+   update the five leagues in your existing matchmovie.json.
 
 7. Restart Sider and the game.
 
@@ -305,19 +300,10 @@ are read from:
 
 SiderAddons\content\odu_goal_scorer\club_badges\
 
-VIDEOS:
+VIDEOS AND CONFIGURATION:
 
-Copy all supplied pundit .usm files into:
-
-SiderAddons\livecpk\IntroServer\movie\intro\
-
-CONFIGURATION:
-
-Merge the supplied halftime ("ht") and full-time ("outro") mappings into:
-
-SiderAddons\content\IntroServer\matchmovie.json
-
-Preserve "pm" and unrelated competition settings.
+Follow "PUNDIT VIDEO SETTINGS - STEP BY STEP" below. It lists every video,
+the folder to copy them into, and the exact settings for all five leagues.
 
 Add these module lines if missing:
 
@@ -330,6 +316,134 @@ lua.module = "odu_live_ft_score_overlay.lua"
 Load competition_coverage.lua before the Replay modules. Keep
 odu_match_flow_test.lua before the score overlays. Do not enable the old
 Replay.lua or ReplayEnd.lua at the same time as their V2 replacements.
+
+
+PUNDIT VIDEO SETTINGS - STEP BY STEP
+==============================================================================
+
+Use these steps for the complete package (Option A) or the pundit add-on
+(Option C). This changes the videos used for halftime and full-time.
+
+STEP 1 - CLOSE AND BACK UP
+
+1. Close the game and Sider.
+2. Open SiderAddons\content\IntroServer\.
+3. Make a backup copy of matchmovie.json somewhere safe, such as a folder
+   on your desktop. Do not delete the original.
+
+STEP 2 - COPY THE VIDEOS
+
+Copy the following .usm files from the package into:
+
+SiderAddons\livecpk\IntroServer\movie\intro\
+
+Premier League:
+  epl_ht_1.usm
+  epl_ht_2.usm
+  epl_ht_3.usm
+  epl_ft_1.usm
+  epl_ft_2.usm
+  epl_ft_3.usm
+
+Serie A:
+  serie_a_ht_1.usm
+  serie_a_ht_2.usm
+  serie_a_ft_1.usm
+  serie_a_ft_2.usm
+
+La Liga:
+  la_liga_ht_1_rebuilt.usm
+  la_liga_ht_2.usm
+  la_liga_ft_1.usm
+  la_liga_ft_2.usm
+
+Ligue 1:
+  ligue_1_ht_1.usm
+  ligue_1_ht_2.usm
+  ligue_1_ft_1.usm
+  ligue_1_ft_2.usm
+
+Bundesliga:
+  bundesliga_ht_1.usm
+  bundesliga_ht_2.usm
+  bundesliga_ft_1.usm
+  bundesliga_ft_2.usm
+
+Check that every filename is exactly as shown, including .usm. The La Liga
+first halftime clip is la_liga_ht_1_rebuilt.usm, not the old version.
+If you already have files with the same names, back them up before replacing
+them. Do not remove existing pre-match videos or other competitions' videos.
+
+STEP 3 - OPEN THE VIDEO SETTINGS
+
+1. Right-click SiderAddons\content\IntroServer\matchmovie.json.
+2. Select Open with, then choose Notepad.
+3. Under "MatchMovie", find "by_competition". Each league has a numbered
+   entry, such as "17": { ... }.
+4. In each league entry, keep its existing "pm" line. Replace only the
+   existing "ht" and "outro" lines with that league's two lines below.
+   "ht" means halftime. "outro" means full-time.
+5. Do not add a second "ht" or "outro" line to the same entry. Do not
+   replace the whole file or change other competition entries.
+
+PREMIER LEAGUE - FIND "17": {
+
+        "ht": ["epl_ht_1.usm", "epl_ht_2.usm", "epl_ht_3.usm"],
+        "outro": ["epl_ft_1.usm", "epl_ft_2.usm", "epl_ft_3.usm"]
+
+SERIE A - FIND "18": {
+
+        "ht": ["serie_a_ht_1.usm", "serie_a_ht_2.usm"],
+        "outro": ["serie_a_ft_1.usm", "serie_a_ft_2.usm"]
+
+LA LIGA - FIND "19": {
+
+        "ht": ["la_liga_ht_1_rebuilt.usm", "la_liga_ht_2.usm"],
+        "outro": ["la_liga_ft_1.usm", "la_liga_ft_2.usm"]
+
+LIGUE 1 - FIND "20": {
+
+        "ht": ["ligue_1_ht_1.usm", "ligue_1_ht_2.usm"],
+        "outro": ["ligue_1_ft_1.usm", "ligue_1_ft_2.usm"]
+
+BUNDESLIGA - FIND "50": {
+
+        "ht": ["bundesliga_ht_1.usm", "bundesliga_ht_2.usm"],
+        "outro": ["bundesliga_ft_1.usm", "bundesliga_ft_2.usm"]
+
+STEP 4 - CHECK COMMAS AND BRACKETS
+
+The two lines above are parts of an existing league entry, NOT a complete
+file. Keep the existing opening and closing braces for each league.
+
+If "pm" comes immediately before "ht", the "pm" value must end with a
+comma. The "ht" line must also end with a comma because "outro" follows it.
+If "outro" is the final setting inside that league's braces, it must NOT
+end with a comma. If another setting follows "outro", add a comma after the
+outro value.
+
+Example showing the shape of one complete entry. Keep YOUR existing "pm"
+value instead of copying this example's placeholder:
+
+      "50": {
+        "pm": "YOUR_EXISTING_PRE_MATCH_VIDEO.usm",
+        "ht": ["bundesliga_ht_1.usm", "bundesliga_ht_2.usm"],
+        "outro": ["bundesliga_ft_1.usm", "bundesliga_ft_2.usm"]
+      },
+
+The comma after the closing brace separates this league from the next
+entry. Keep the existing separator, or omit it if this is the final entry
+in your file. Do not add an extra closing brace.
+
+STEP 5 - SAVE AND TEST
+
+1. Save matchmovie.json in Notepad. Ensure the filename is still
+   matchmovie.json, not matchmovie.json.txt.
+2. Restart Sider and the game. Play to halftime and full-time without
+   skipping the video.
+3. The lists select randomly, so the same clip can appear again.
+4. If something goes wrong, close Sider and the game and restore your
+   backed-up matchmovie.json. Restore any overwritten videos from backup.
 
 
 OPTION D - STUDIO INTRO ONLY (EXISTING ODU USERS)
