@@ -1,0 +1,290 @@
+ODU MATCHDAY LIVE 2.0
+By ODUGAMES
+For SP Football Life 2027 / PES 2021
+
+Thank you for downloading ODU Matchday Live!
+
+Choose ONE:
+
+1. FULL 2.0 - everything
+2. FORM CARD ONLY - for existing ODU users
+3. PUNDIT VIDEOS + SCORE + MANAGERS - no tables
+4. STUDIO INTRO ONLY
+
+The separate options use some shared files. If you combine options, add
+each sider.ini line only once.
+
+
+BEFORE INSTALLING
+==============================================================================
+
+You need Sider. The pundit and studio options also need a compatible,
+working IntroServer V2 installation.
+
+1. Close the game and Sider.
+2. Back up your sider.ini and any files you will replace. If you use
+   IntroServer, also back up content\IntroServer\matchmovie.json.
+3. Copy folders INTO SiderAddons; merge folders, do not delete the old ones.
+4. Add missing lines to sider.ini. Do not replace the whole file.
+
+In sider.ini, make sure these settings are enabled:
+
+  livecpk.enabled = 1
+  match-stats.enabled = 1
+  lua.enabled = 1
+  luajit.ext.enabled = 1
+
+If you install the pundit videos, also add this line if missing:
+
+  cpk.root = ".\livecpk\IntroServer"
+
+
+1. FULL 2.0 INSTALLATION
+==============================================================================
+
+Includes Goal Rush, manager cards, simulated tables, scorer cards,
+Matchday Chronicle, form cards, studio intro and pundit videos.
+
+COPY INTO SiderAddons:
+
+  modules\
+    odu_match_flow_test.lua
+    goal_rush_multileague.lua
+    goal_rush_broadcast_v6_1_bridge.lua
+    goal_rush_table_engine.lua
+    goal_rush_epl_table_bridge.lua
+    halftime_manager_auto_v2_1_period_grace.lua
+    fulltime_manager_auto_v1_9_five_second_grace.lua
+    matchday_chronicle_v1_3_bridge.lua
+    matchday_chronicle_v1_3_bridge.ini
+    odu_goal_scorer.lua
+    odu_match_story.lua
+    odu_match_story.ini
+    odu_pre_match_intro.lua
+    odu_live_ht_score_overlay.lua
+    odu_live_ft_score_overlay.lua
+    IntroServer\
+      competition_coverage.lua
+      ExhibitionResolver.lua
+      MenuIntro_V2.lua
+      Replay_V2.lua
+      ReplayEnd_V2.lua
+      Pre_MatchIntro_V2.lua
+
+  content\
+    goalrush\                    (renderer, config and artwork)
+    odu_goal_scorer\             (scorer renderer, backgrounds and badges)
+    odu_story\                   (renderers and logos)
+    odu_pre_match_intro\         (five backgrounds and music folder)
+
+  livecpk\IntroServer\movie\intro\
+    All 22 pundit videos listed in PUNDIT VIDEO SETTINGS below.
+
+Keep your existing CommonLib and compatible IntroServer setup. In
+content\matchday-chronicle\, keep your own matches.txt. If you do not
+have one, create the folder and an empty matches.txt.
+
+ADD THESE SIDER.INI LINES, IF MISSING:
+
+  lua.module = "odu_match_flow_test.lua"
+  lua.module = "lib\CommonLib.lua"
+  lua.module = "odu_pre_match_intro.lua"
+  lua.module = "IntroServer\competition_coverage.lua"
+  lua.module = "IntroServer\ExhibitionResolver.lua"
+  lua.module = "IntroServer\MenuIntro_V2.lua"
+  lua.module = "IntroServer\Replay_V2.lua"
+  lua.module = "IntroServer\ReplayEnd_V2.lua"
+  lua.module = "IntroServer\Pre_MatchIntro_V2.lua"
+  lua.module = "goal_rush_multileague.lua"
+  lua.module = "goal_rush_broadcast_v6_1_bridge.lua"
+  lua.module = "odu_goal_scorer.lua"
+  lua.module = "matchday_chronicle_v1_3_bridge.lua"
+  lua.module = "halftime_manager_auto_v2_1_period_grace.lua"
+  lua.module = "fulltime_manager_auto_v1_9_five_second_grace.lua"
+  lua.module = "goal_rush_table_engine.lua"
+  lua.module = "goal_rush_epl_table_bridge.lua"
+  lua.module = "odu_match_story.lua"
+  lua.module = "odu_live_ht_score_overlay.lua"
+  lua.module = "odu_live_ft_score_overlay.lua"
+
+Keep the lines in this order relative to one another. Keep your other
+existing Sider lines. Do not enable old Replay.lua with Replay_V2.lua or
+old ReplayEnd.lua with ReplayEnd_V2.lua.
+
+Finally, follow PUNDIT VIDEO SETTINGS below, then restart Sider and the
+game. Do not install the no-table manager test from option 3 as well.
+
+
+2. FORM CARD ONLY - EXISTING ODU USERS
+==============================================================================
+
+This adds form cards to an existing working ODU Goal Rush/table setup.
+The form card uses its matchday history; it is not independent of tables.
+
+COPY INTO SiderAddons:
+
+  modules\odu_match_story.lua
+  modules\odu_match_story.ini
+  content\odu_story\story_card_dx.dll
+  content\odu_story\logos\
+
+For club badges, keep the existing scorer setup and:
+
+  content\odu_goal_scorer\club_badges\
+
+Keep your existing 2.0 Goal Rush multi-league module, Goal Rush bridge,
+EPL table engine, match-flow module and their required renderer/assets.
+Keep Chronicle and content\matchday-chronicle\matches.txt for recorded
+European match history.
+
+ADD THESE SIDER.INI LINES, IF MISSING:
+
+  lua.module = "odu_match_flow_test.lua"
+  lua.module = "goal_rush_multileague.lua"
+  lua.module = "goal_rush_broadcast_v6_1_bridge.lua"
+  lua.module = "goal_rush_table_engine.lua"
+  lua.module = "odu_goal_scorer.lua"
+  lua.module = "matchday_chronicle_v1_3_bridge.lua"
+  lua.module = "odu_match_story.lua"
+
+Use the full existing scorer installation if enabling its module. Form
+builds as results are recorded, so the card may not show on the first
+matchday. Goal Rush manager and table popups remain active.
+
+
+3. PUNDIT VIDEOS + SCORE + MANAGERS - NO TABLES
+==============================================================================
+
+For users with the same compatible IntroServer V2 and ODU Goal Rush
+setup. This is the separate no-table test; do not use it alongside the
+full 2.0 multi-league module.
+
+COPY INTO SiderAddons:
+
+  modules\
+    odu_match_flow_test.lua
+    odu_pundit_managers_only.lua
+    halftime_manager_auto_v2_1_period_grace.lua
+    fulltime_manager_auto_v1_9_five_second_grace.lua
+    odu_live_ht_score_overlay.lua
+    odu_live_ft_score_overlay.lua
+    IntroServer\Replay_V2.lua
+    IntroServer\ReplayEnd_V2.lua
+
+  content\odu_story\odu_pundit_score_dx.dll
+  content\odu_goal_scorer\club_badges\
+  content\goalrush\
+    goalrush_dx.dll, config.ini, halftime\, logos\, league_badges\
+    and epl_badges\ from the matching ODU Goal Rush setup
+
+  livecpk\IntroServer\movie\intro\
+    All 22 pundit videos listed below.
+
+Keep your working IntroServer competition_coverage.lua and existing
+matching ODU Goal Rush bridge. Do not install a second Goal Rush bridge.
+
+ADD THESE SIDER.INI LINES, IF MISSING:
+
+  lua.module = "odu_match_flow_test.lua"
+  lua.module = "lib\CommonLib.lua"
+  lua.module = "IntroServer\competition_coverage.lua"
+  lua.module = "IntroServer\Replay_V2.lua"
+  lua.module = "IntroServer\ReplayEnd_V2.lua"
+  lua.module = "odu_pundit_managers_only.lua"
+  lua.module = "goal_rush_broadcast_v6_1_bridge.lua"
+  lua.module = "halftime_manager_auto_v2_1_period_grace.lua"
+  lua.module = "fulltime_manager_auto_v1_9_five_second_grace.lua"
+  lua.module = "odu_live_ht_score_overlay.lua"
+  lua.module = "odu_live_ft_score_overlay.lua"
+
+Keep the relative order shown. Do not enable goal_rush_multileague.lua,
+goal_rush_table_engine.lua or goal_rush_epl_table_bridge.lua with this
+no-table setup. Back up your existing setup before changing it.
+
+Follow PUNDIT VIDEO SETTINGS below. The no-table version needs an in-game
+test with your installed Goal Rush version.
+
+
+4. STUDIO INTRO ONLY
+==============================================================================
+
+For users with a compatible, working IntroServer V2 setup.
+
+COPY INTO SiderAddons:
+
+  modules\odu_pre_match_intro.lua
+  content\odu_story\story_card_dx.dll
+  content\odu_pre_match_intro\
+    bundesliga.png, laliga.png, ligue_1.png, premier_league.png,
+    serie_a.png and the music\ folder
+
+For club badges, keep the complete ODU scorer setup and:
+
+  content\odu_goal_scorer\club_badges\
+
+ADD THESE SIDER.INI LINES, IF MISSING:
+
+  lua.module = "lib\CommonLib.lua"
+  lua.module = "odu_pre_match_intro.lua"
+  lua.module = "IntroServer\competition_coverage.lua"
+  lua.module = "IntroServer\ExhibitionResolver.lua"
+  lua.module = "IntroServer\Pre_MatchIntro_V2.lua"
+  lua.module = "odu_goal_scorer.lua"
+
+Keep the studio module before Pre_MatchIntro_V2.lua. Without the scorer
+identity module and badges, the studio may show without club badges.
+Enabling the scorer module can also show goal-scorer cards.
+
+
+PUNDIT VIDEO SETTINGS - OPTIONS 1 AND 3
+==============================================================================
+
+Copy the videos into SiderAddons\livecpk\IntroServer\movie\intro\.
+Open SiderAddons\content\IntroServer\matchmovie.json in Notepad.
+
+Under "MatchMovie" and "by_competition", find each league number. Keep
+its existing "pm" value and replace only its "ht" and "outro" values:
+
+Premier League ("17"):
+  "ht": ["epl_ht_1.usm", "epl_ht_2.usm", "epl_ht_3.usm"],
+  "outro": ["epl_ft_1.usm", "epl_ft_2.usm", "epl_ft_3.usm"]
+
+Serie A ("18"):
+  "ht": ["serie_a_ht_1.usm", "serie_a_ht_2.usm"],
+  "outro": ["serie_a_ft_1.usm", "serie_a_ft_2.usm"]
+
+La Liga ("19"):
+  "ht": ["la_liga_ht_1_rebuilt.usm", "la_liga_ht_2.usm"],
+  "outro": ["la_liga_ft_1.usm", "la_liga_ft_2.usm"]
+
+Ligue 1 ("20"):
+  "ht": ["ligue_1_ht_1.usm", "ligue_1_ht_2.usm"],
+  "outro": ["ligue_1_ft_1.usm", "ligue_1_ft_2.usm"]
+
+Bundesliga ("50"):
+  "ht": ["bundesliga_ht_1.usm", "bundesliga_ht_2.usm"],
+  "outro": ["bundesliga_ft_1.usm", "bundesliga_ft_2.usm"]
+
+Keep the existing brackets and other competitions. The "pm" value
+before "ht" needs a comma, and "ht" needs a comma. The last setting
+inside each league entry has no comma. Save as matchmovie.json, not
+matchmovie.json.txt.
+
+Videos are random, so the same one can appear again. In the tested
+exhibition, halftime played but the full-time video did not.
+
+
+FINISH
+==============================================================================
+
+Restart Sider and the game. If something goes wrong, close both and
+restore your backups.
+
+Simulated tables and results do not change the game's official standings.
+Keep your own Goal Rush table/story saves and Chronicle history when
+updating.
+
+This mod is FREE. Please do not sell it or include it in paid content.
+
+Enjoy!
+ODUGAMES
