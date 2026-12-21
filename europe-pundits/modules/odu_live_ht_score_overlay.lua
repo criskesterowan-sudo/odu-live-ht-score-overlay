@@ -1,4 +1,4 @@
-local m = { version = "0.4-europe-score-test" }
+local m = { version = "0.4.1-europe-id-test" }
 
 local root, renderer, kernel
 local match_signature
@@ -11,6 +11,7 @@ local europe_video_at
 
 local function european_competition(tid)
     return tid == 2 or tid == 3 or tid == 4 or tid == 5 or tid == 6
+        or tid == 1026 or tid == 1027 or tid == 1029
 end
 
 local function say(message)
@@ -263,8 +264,10 @@ function m.init(ctx)
         if not half_seen or not half_at or type(clip) ~= "string" then return end
         local normalized = clip:lower():gsub("/", "\\")
         local tid = tonumber(ctx.tournament_id)
-        if ((tid == 2 or tid == 3 or tid == 4) and normalized:match("^movie\\intro\\odu_ucl_ht_[123]$")
-            or (tid == 5 or tid == 6) and normalized:match("^movie\\intro\\odu_uel_ht_[123]$"))
+        if ((tid == 2 or tid == 3 or tid == 4 or tid == 1026 or tid == 1027)
+                and normalized:match("^movie\\intro\\odu_ucl_ht_[123]$")
+            or (tid == 5 or tid == 6 or tid == 1029)
+                and normalized:match("^movie\\intro\\odu_uel_ht_[123]$"))
             and not europe_video_at then
             europe_video_at = now()
             say(string.format("European video request #%d for %s", count, normalized))

@@ -61,8 +61,8 @@ local function setup(which, tid)
     return m, ctx
 end
 
-for _, tid in ipairs({2, 3, 4, 5, 6}) do
-    local competition = tid <= 4 and "ucl" or "uel"
+for _, tid in ipairs({2, 3, 4, 5, 6, 1026, 1027, 1029}) do
+    local competition = (tid <= 4 or tid == 1026 or tid == 1027) and "ucl" or "uel"
     local m, ctx = setup("ht", tid)
     m.make_key(ctx, "common\\script\\flow\\match\\matchprehalftime.json")
     tick = 23000

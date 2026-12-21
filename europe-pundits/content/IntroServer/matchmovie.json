@@ -599,18 +599,18 @@
       },
       "1026": {
         "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
-        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
-        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+        "ht": ["odu_ucl_ht_1.usm", "odu_ucl_ht_2.usm", "odu_ucl_ht_3.usm"],
+        "outro": ["odu_ucl_ft_1.usm", "odu_ucl_ft_2.usm"]
       },
       "1027": {
         "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
-        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
-        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+        "ht": ["odu_ucl_ht_1.usm", "odu_ucl_ht_2.usm", "odu_ucl_ht_3.usm"],
+        "outro": ["odu_ucl_ft_1.usm", "odu_ucl_ft_2.usm"]
       },
       "1029": {
         "pm": "uel_pm.usm",
-        "ht": "uel_ht.usm",
-        "outro": "uel_outro.usm"
+        "ht": ["odu_uel_ht_1.usm", "odu_uel_ht_2.usm", "odu_uel_ht_3.usm"],
+        "outro": ["odu_uel_ft_1.usm", "odu_uel_ft_2.usm"]
       },
       "1032": {
         "pm": "copa_lib_pm.usm",

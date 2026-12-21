@@ -1,4 +1,4 @@
-local m = { version = "0.8-europe-score-test" }
+local m = { version = "0.8.1-europe-id-test" }
 
 local root, renderer, kernel
 local signature, final_at, video_at, snapshot, video_clip
@@ -95,6 +95,7 @@ local function show_score(ctx, elapsed)
     local uses_match_data = tournament_id == 17 or tournament_id == 20
         or tournament_id == 2 or tournament_id == 3 or tournament_id == 4
         or tournament_id == 5 or tournament_id == 6
+        or tournament_id == 1026 or tournament_id == 1027 or tournament_id == 1029
     if uses_match_data then
         home, away = match_data_teams(ctx)
     elseif ctx.goalrush_multi_match then
@@ -249,9 +250,9 @@ function m.init(ctx)
             or normalized == "movie\\intro\\bundesliga_ft_2"
             or normalized == "movie\\intro\\ligue_1_ft_1"
             or normalized == "movie\\intro\\ligue_1_ft_2"
-            or ((tid == 2 or tid == 3 or tid == 4)
+            or ((tid == 2 or tid == 3 or tid == 4 or tid == 1026 or tid == 1027)
                 and normalized:match("^movie\\intro\\odu_ucl_ft_[12]$"))
-            or ((tid == 5 or tid == 6)
+            or ((tid == 5 or tid == 6 or tid == 1029)
                 and normalized:match("^movie\\intro\\odu_uel_ft_[12]$"))
         if not supported_clip then return end
         video_at, video_clip = now(), normalized

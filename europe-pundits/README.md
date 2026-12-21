@@ -1,6 +1,12 @@
 # European pundit test
 
-Install both `ODU_Champions_Pundits_Test.zip` and
+**Hold testing:** the first test missed competition IDs used in the user's
+installation, and a crash was reported after an EPL video. The cause of
+the crash is not established. Restore the backed-up configuration and
+score modules while investigating; do not assume the ID correction fixes
+the crash. The original ZIPs still contain the initial version.
+
+The original test required both `ODU_Champions_Pundits_Test.zip` and
 `ODU_Europa_Pundits_Videos.zip` as described in
 `INSTALL_EUROPE_PUNDITS.txt`. The configuration is based on the user's
 supplied IntroServer and score modules; it does not replace a renderer.
