@@ -1,0 +1,1145 @@
+{
+  "version": 1,
+  "owner": "PES21_Intros_sider",
+  "generated_by": "FL26 Presentation Coverage Manager",
+  "MatchMovie": {
+    "enabled": true,
+    "by_competition": {
+      "1": {
+        "pm": [
+          "cwc_pm_1.usm",
+          "cwc_pm_2.usm"
+        ],
+        "ht": "cwc_ht.usm",
+        "outro": "cwc_outro.usm"
+      },
+      "2": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["odu_ucl_ht_1.usm", "odu_ucl_ht_2.usm", "odu_ucl_ht_3.usm"],
+        "outro": ["odu_ucl_ft_1.usm", "odu_ucl_ft_2.usm"]
+      },
+      "3": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["odu_ucl_ht_1.usm", "odu_ucl_ht_2.usm", "odu_ucl_ht_3.usm"],
+        "outro": ["odu_ucl_ft_1.usm", "odu_ucl_ft_2.usm"]
+      },
+      "4": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["odu_ucl_ht_1.usm", "odu_ucl_ht_2.usm", "odu_ucl_ht_3.usm"],
+        "outro": ["odu_ucl_ft_1.usm", "odu_ucl_ft_2.usm"]
+      },
+      "5": {
+        "pm": "uel_pm.usm",
+        "ht": ["odu_uel_ht_1.usm", "odu_uel_ht_2.usm", "odu_uel_ht_3.usm"],
+        "outro": ["odu_uel_ft_1.usm", "odu_uel_ft_2.usm"]
+      },
+      "6": {
+        "pm": "uel_pm.usm",
+        "ht": ["odu_uel_ht_1.usm", "odu_uel_ht_2.usm", "odu_uel_ht_3.usm"],
+        "outro": ["odu_uel_ft_1.usm", "odu_uel_ft_2.usm"]
+      },
+      "7": {
+        "pm": "uefa_super_cup_pm.usm",
+        "ht": "uefa_super_cup_ht.usm",
+        "outro": "uefa_super_cup_outro.usm"
+      },
+      "8": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "9": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "10": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "15": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "16": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "17": {
+        "pm": [
+          "epl_pm_1.usm",
+          "epl_pm_2.usm",
+          "epl_pm_3.usm",
+          "epl_pm_4.usm"
+        ],
+        "ht": ["epl_ht_1.usm", "epl_ht_2.usm", "epl_ht_3.usm"],
+        "outro": ["epl_ft_1.usm", "epl_ft_2.usm", "epl_ft_3.usm"]
+      },
+
+      "18": {
+        "pm": [
+          "serie_a_pm_1.usm",
+          "serie_a_pm_2.usm"
+        ],
+        "ht": ["serie_a_ht_1.usm", "serie_a_ht_2.usm"],
+        "outro": ["serie_a_ft_1.usm", "serie_a_ft_2.usm"]
+      },
+      "19": {
+        "pm": "la_liga_pm.usm",
+        "ht": ["la_liga_ht_1_rebuilt.usm", "la_liga_ht_2.usm"],
+        "outro": ["la_liga_ft_1.usm", "la_liga_ft_2.usm"]
+      },
+      "20": {
+        "pm": [
+          "ligue_1_pm_1.usm",
+          "ligue_1_pm_2.usm"
+        ],
+        "ht": ["ligue_1_ht_1.usm", "ligue_1_ht_2.usm"],
+        "outro": ["ligue_1_ft_1.usm", "ligue_1_ft_2.usm"]
+
+      },
+      "21": {
+        "pm": "eredivisie_pm.usm",
+        "ht": "eredivisie_ht.usm",
+        "outro": "eredivisie_outro.usm"
+      },
+      "22": {
+        "pm": "liga_portugal_pm.usm",
+        "ht": "liga_portugal_ht.usm",
+        "outro": "liga_portugal_outro.usm"
+      },
+      "23": {
+        "pm": "fa_cup_pm.usm",
+        "ht": "fa_cup_ht.usm",
+        "outro": "fa_cup_outro.usm"
+      },
+      "24": {
+        "pm": "coppa_italia_pm.usm",
+        "ht": "coppa_italia_ht.usm",
+        "outro": "coppa_italia_outro.usm"
+      },
+      "25": {
+        "pm": "copa_del_rey_pm.usm",
+        "ht": "copa_del_rey_ht.usm",
+        "outro": "copa_del_rey_outro.usm"
+      },
+      "27": {
+        "pm": "knvb_beker_pm.usm",
+        "ht": "knvb_beker_ht.usm",
+        "outro": "knvb_beker_outro.usm"
+      },
+      "28": {
+        "pm": "taca_portugal_pm.usm",
+        "ht": "taca_portugal_ht.usm",
+        "outro": "taca_portugal_outro.usm"
+      },
+      "29": {
+        "pm": "brasileirao_pm.usm",
+        "ht": "brasileirao_ht.usm",
+        "outro": "brasileirao_outro.usm"
+      },
+      "30": {
+        "pm": "superliga_arg_pm.usm",
+        "ht": "superliga_arg_ht.usm",
+        "outro": "superliga_arg_outro.usm"
+      },
+      "31": {
+        "pm": "copa_brasil_pm.usm",
+        "ht": "copa_brasil_ht.usm",
+        "outro": "copa_brasil_outro.usm"
+      },
+      "34": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "35": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "36": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "37": {
+        "pm": "nac_qual_pm.usm",
+        "ht": "nac_qual_ht.usm",
+        "outro": "nac_qual_outro.usm"
+      },
+      "38": {
+        "pm": "sa_qual_pm.usm",
+        "ht": "sa_qual_ht.usm",
+        "outro": "sa_qual_outro.usm"
+      },
+      "39": {
+        "pm": "asian_qual_pm.usm",
+        "ht": "asian_qual_ht.usm",
+        "outro": "asian_qual_outro.usm"
+      },
+      "40": {
+        "pm": "african_qual_pm.usm",
+        "ht": "african_qual_ht.usm",
+        "outro": "african_qual_outro.usm"
+      },
+      "41": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "42": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "43": {
+        "pm": "copa_america_pm.usm",
+        "ht": "copa_america_ht.usm",
+        "outro": "copa_america_outro.usm"
+      },
+      "44": {
+        "pm": "afc_asian_pm.usm",
+        "ht": "afc_asian_ht.usm",
+        "outro": "afc_asian_outro.usm"
+      },
+      "45": {
+        "pm": "afc_asian_pm.usm",
+        "ht": "afc_asian_ht.usm",
+        "outro": "afc_asian_outro.usm"
+      },
+      "46": {
+        "pm": "afcon_pm.usm",
+        "ht": "afcon_ht.usm",
+        "outro": "afcon_outro.usm"
+      },
+      "50": {
+        "pm": [
+          "bundesliga_pm_1.usm",
+          "bundesliga_pm_2.usm"
+        ],
+        "ht": ["bundesliga_ht_1.usm", "bundesliga_ht_2.usm"],
+        "outro": ["bundesliga_ft_1.usm", "bundesliga_ft_2.usm"]
+      },
+      "51": {
+        "pm": ["mls_pm_1.usm", "mls_pm_2.usm"],
+        "ht": "mls_ht.usm",
+        "outro": "mls_outro.usm"
+      },
+      "52": {
+        "pm": "j_league_pm.usm",
+        "ht": "j_league_ht.usm",
+        "outro": "j_league_outro.usm"
+      },
+      "53": {
+        "pm": "dfb_pokal_pm.usm",
+        "ht": "dfb_pokal_ht.usm",
+        "outro": "dfb_pokal_outro.usm"
+      },
+      "54": {
+        "pm": "mls_cup_pm.usm",
+        "ht": "mls_cup_ht.usm",
+        "outro": "mls_cup_outro.usm"
+      },
+      "55": {
+        "pm": "japan_cup_pm.usm",
+        "ht": "japan_cup_ht.usm",
+        "outro": "japan_cup_outro.usm"
+      },
+      "59": {
+        "pm": "copa_argentina_pm.usm",
+        "ht": "copa_argentina_ht.usm",
+        "outro": "copa_argentina_outro.usm"
+      },
+      "67": {
+        "pm": "chile_pm.usm",
+        "ht": "chile_ht.usm",
+        "outro": "chile_outro.usm"
+      },
+      "68": {
+        "pm": "copa_chile_pm.usm",
+        "ht": "copa_chile_ht.usm",
+        "outro": "copa_chile_outro.usm"
+      },
+      "79": {
+        "pm": [
+          "efl_pm_1.usm",
+          "efl_pm_2.usm"
+        ],
+        "ht": [
+          "efl_ht_1.usm",
+          "efl_ht_2.usm"
+        ],
+        "outro": [
+          "efl_outro_1.usm",
+          "efl_outro_2.usm"
+        ]
+      },
+      "80": {
+        "pm": "la_liga_2_pm.usm",
+        "ht": "la_liga_2_ht.usm",
+        "outro": "la_liga_2_outro.usm"
+      },
+      "81": {
+        "pm": "ligue_2_pm.usm",
+        "ht": "ligue_2_ht.usm",
+        "outro": "ligue_2_outro.usm"
+      },
+      "82": {
+        "pm": ["serie_b_pm_1.usm", "serie_b_pm_2.usm"],
+        "ht": "serie_b_ht.usm",
+        "outro": "serie_b_outro.usm"
+      },
+      "83": {
+        "pm": "efl_playoffs_pm.usm",
+        "ht": "efl_playoffs_ht.usm",
+        "outro": "efl_playoffs_outro.usm"
+      },
+      "84": {
+        "pm": "la_liga_2_po_pm.usm",
+        "ht": "la_liga_2_po_ht.usm",
+        "outro": "la_liga_2_po_outro.usm"
+      },
+      "85": {
+        "pm": "serie_b_po_pm.usm",
+        "ht": "serie_b_po_ht.usm",
+        "outro": "serie_b_po_outro.usm"
+      },
+      "86": {
+        "pm": "community_shield_pm.usm",
+        "ht": "community_shield_ht.usm",
+        "outro": "community_shield_outro.usm"
+      },
+      "87": {
+        "pm": "supercopa_esp_pm.usm",
+        "ht": "supercopa_esp_ht.usm",
+        "outro": "supercopa_esp_outro.usm"
+      },
+      "88": {
+        "pm": "trophee_champions_pm.usm",
+        "ht": "trophee_champions_ht.usm",
+        "outro": "trophee_champions_outro.usm"
+      },
+      "89": {
+        "pm": "supercoppa_ita_pm.usm",
+        "ht": "supercoppa_ita_ht.usm",
+        "outro": "supercoppa_ita_outro.usm"
+      },
+      "90": {
+        "pm": "cruyff_shield_pm.usm",
+        "ht": "cruyff_shield_ht.usm",
+        "outro": "cruyff_shield_outro.usm"
+      },
+      "91": {
+        "pm": "supertaca_pt_pm.usm",
+        "ht": "supertaca_pt_ht.usm",
+        "outro": "supertaca_pt_outro.usm"
+      },
+      "92": {
+        "pm": "supercopa_arg_pm.usm",
+        "ht": "supercopa_arg_ht.usm",
+        "outro": "supercopa_arg_outro.usm"
+      },
+      "95": {
+        "pm": "dfl_supercup_pm.usm",
+        "ht": "dfl_supercup_ht.usm",
+        "outro": "dfl_supercup_outro.usm"
+      },
+      "97": {
+        "pm": "japan_supercup_pm.usm",
+        "ht": "japan_supercup_ht.usm",
+        "outro": "japan_supercup_outro.usm"
+      },
+      "104": {
+        "pm": "copa_america_pm.usm",
+        "ht": "copa_america_ht.usm",
+        "outro": "copa_america_outro.usm"
+      },
+      "105": {
+        "pm": "icc_pm.usm",
+        "ht": "icc_ht.usm",
+        "outro": "icc_outro.usm"
+      },
+      "106": {
+        "pm": "icc_pm.usm",
+        "ht": "icc_ht.usm",
+        "outro": "icc_outro.usm"
+      },
+      "107": {
+        "pm": "icc_pm.usm",
+        "ht": "icc_ht.usm",
+        "outro": "icc_outro.usm"
+      },
+      "115": {
+        "pm": "jupiler_pm.usm",
+        "ht": "jupiler_ht.usm",
+        "outro": "jupiler_outro.usm"
+      },
+      "116": {
+        "pm": ["rpl_pm_1.usm", "rpl_pm_2.usm"],
+        "ht": "rpl_ht.usm",
+        "outro": "rpl_outro.usm"
+      },
+      "118": {
+        "pm": "turkish_sl_pm.usm",
+        "ht": "turkish_sl_ht.usm",
+        "outro": "turkish_sl_outro.usm"
+      },
+      "122": {
+        "pm": "croky_cup_pm.usm",
+        "ht": "croky_cup_ht.usm",
+        "outro": "croky_cup_outro.usm"
+      },
+      "123": {
+        "pm": "russian_cup_pm.usm",
+        "ht": "russian_cup_ht.usm",
+        "outro": "russian_cup_outro.usm"
+      },
+      "125": {
+        "pm": "ziraat_pm.usm",
+        "ht": "ziraat_ht.usm",
+        "outro": "ziraat_outro.usm"
+      },
+      "126": {
+        "pm": "copa_betplay_pm.usm",
+        "ht": "copa_betplay_ht.usm",
+        "outro": "copa_betplay_outro.usm"
+      },
+      "128": {
+        "pm": "belgian_supercup_pm.usm",
+        "ht": "belgian_supercup_ht.usm",
+        "outro": "belgian_supercup_outro.usm"
+      },
+      "129": {
+        "pm": "russian_supercup_pm.usm",
+        "ht": "russian_supercup_ht.usm",
+        "outro": "russian_supercup_outro.usm"
+      },
+      "130": {
+        "pm": "turkish_supercup_pm.usm",
+        "ht": "turkish_supercup_ht.usm",
+        "outro": "turkish_supercup_outro.usm"
+      },
+      "131": {
+        "pm": "superliga_aguila_pm.usm",
+        "ht": "superliga_aguila_ht.usm",
+        "outro": "superliga_aguila_outro.usm"
+      },
+      "133": {
+        "pm": "spfl_pm.usm",
+        "ht": "spfl_ht.usm",
+        "outro": "spfl_outro.usm"
+      },
+      "134": {
+        "pm": "spfl_pm.usm",
+        "ht": "spfl_ht.usm",
+        "outro": "spfl_outro.usm"
+      },
+      "135": {
+        "pm": "spfl_pm.usm",
+        "ht": "spfl_ht.usm",
+        "outro": "spfl_outro.usm"
+      },
+      "136": {
+        "pm": "spfl_pm.usm",
+        "ht": "spfl_ht.usm",
+        "outro": "spfl_outro.usm"
+      },
+      "137": {
+        "pm": "scottish_cup_pm.usm",
+        "ht": "scottish_cup_ht.usm",
+        "outro": "scottish_cup_outro.usm"
+      },
+      "141": {
+        "pm": "danish_3f_pm.usm",
+        "ht": "danish_3f_ht.usm",
+        "outro": "danish_3f_outro.usm"
+      },
+      "142": {
+        "pm": "danish_cup_pm.usm",
+        "ht": "danish_cup_ht.usm",
+        "outro": "danish_cup_outro.usm"
+      },
+      "147": {
+        "pm": "danish_3f_pm.usm",
+        "ht": "danish_3f_ht.usm",
+        "outro": "danish_3f_outro.usm"
+      },
+      "148": {
+        "pm": "danish_3f_pm.usm",
+        "ht": "danish_3f_ht.usm",
+        "outro": "danish_3f_outro.usm"
+      },
+      "149": {
+        "pm": "danish_3f_pm.usm",
+        "ht": "danish_3f_ht.usm",
+        "outro": "danish_3f_outro.usm"
+      },
+      "150": {
+        "pm": "danish_3f_pm.usm",
+        "ht": "danish_3f_ht.usm",
+        "outro": "danish_3f_outro.usm"
+      },
+      "151": {
+        "pm": "danish_3f_pm.usm",
+        "ht": "danish_3f_ht.usm",
+        "outro": "danish_3f_outro.usm"
+      },
+      "155": {
+        "pm": "jupiler_pm.usm",
+        "ht": "jupiler_ht.usm",
+        "outro": "jupiler_outro.usm"
+      },
+      "156": {
+        "pm": "jupiler_pm.usm",
+        "ht": "jupiler_ht.usm",
+        "outro": "jupiler_outro.usm"
+      },
+      "157": {
+        "pm": "jupiler_pm.usm",
+        "ht": "jupiler_ht.usm",
+        "outro": "jupiler_outro.usm"
+      },
+      "158": {
+        "pm": "jupiler_pm.usm",
+        "ht": "jupiler_ht.usm",
+        "outro": "jupiler_outro.usm"
+      },
+      "159": {
+        "pm": "jupiler_pm.usm",
+        "ht": "jupiler_ht.usm",
+        "outro": "jupiler_outro.usm"
+      },
+      "160": {
+        "pm": "liga_betplay_pm.usm",
+        "ht": "liga_betplay_ht.usm",
+        "outro": "liga_betplay_outro.usm"
+      },
+      "161": {
+        "pm": "liga_betplay_pm.usm",
+        "ht": "liga_betplay_ht.usm",
+        "outro": "liga_betplay_outro.usm"
+      },
+      "162": {
+        "pm": ["saudi_league_pm_1.usm", "saudi_league_pm_2.usm"],
+        "ht": "saudi_league_ht.usm",
+        "outro": "saudi_league_outro.usm"
+      },
+      "163": {
+        "pm": "brasileiro_b_pm.usm",
+        "ht": "brasileiro_b_ht.usm",
+        "outro": "brasileiro_b_outro.usm"
+      },
+      "164": {
+        "pm": "saudi_kings_cup_pm.usm",
+        "ht": "saudi_kings_cup_ht.usm",
+        "outro": "saudi_kings_cup_outro.usm"
+      },
+      "165": {
+        "pm": "saudi_supercup_pm.usm",
+        "ht": "saudi_supercup_ht.usm",
+        "outro": "saudi_supercup_outro.usm"
+      },
+      "166": {
+        "pm": ["mls_pm_1.usm", "mls_pm_2.usm"],
+        "ht": "mls_ht.usm",
+        "outro": "mls_outro.usm"
+      },
+      "167": {
+        "pm": ["mls_pm_1.usm", "mls_pm_2.usm"],
+        "ht": "mls_ht.usm",
+        "outro": "mls_outro.usm"
+      },
+      "168": {
+        "pm": "liga_betplay_pm.usm",
+        "ht": "liga_betplay_ht.usm",
+        "outro": "liga_betplay_outro.usm"
+      },
+      "169": {
+        "pm": "liga_betplay_pm.usm",
+        "ht": "liga_betplay_ht.usm",
+        "outro": "liga_betplay_outro.usm"
+      },
+      "1026": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "1027": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "1029": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "1032": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "1033": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "1039": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "1058": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "1060": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "1061": {
+        "pm": "nac_qual_pm.usm",
+        "ht": "nac_qual_ht.usm",
+        "outro": "nac_qual_outro.usm"
+      },
+      "1062": {
+        "pm": "sa_qual_pm.usm",
+        "ht": "sa_qual_ht.usm",
+        "outro": "sa_qual_outro.usm"
+      },
+      "1063": {
+        "pm": "asian_qual_pm.usm",
+        "ht": "asian_qual_ht.usm",
+        "outro": "asian_qual_outro.usm"
+      },
+      "1064": {
+        "pm": "african_qual_pm.usm",
+        "ht": "african_qual_ht.usm",
+        "outro": "african_qual_outro.usm"
+      },
+      "1065": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "1068": {
+        "pm": "afc_asian_pm.usm",
+        "ht": "afc_asian_ht.usm",
+        "outro": "afc_asian_outro.usm"
+      },
+      "1128": {
+        "pm": "copa_america_pm.usm",
+        "ht": "copa_america_ht.usm",
+        "outro": "copa_america_outro.usm"
+      },
+      "2050": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "2051": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "2053": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "2056": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "2057": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "2063": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "2082": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "2084": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "2087": {
+        "pm": "asian_qual_pm.usm",
+        "ht": "asian_qual_ht.usm",
+        "outro": "asian_qual_outro.usm"
+      },
+      "2088": {
+        "pm": "african_qual_pm.usm",
+        "ht": "african_qual_ht.usm",
+        "outro": "african_qual_outro.usm"
+      },
+      "2089": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "2092": {
+        "pm": "afc_asian_pm.usm",
+        "ht": "afc_asian_ht.usm",
+        "outro": "afc_asian_outro.usm"
+      },
+      "2152": {
+        "pm": "copa_america_pm.usm",
+        "ht": "copa_america_ht.usm",
+        "outro": "copa_america_outro.usm"
+      },
+      "3074": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "3075": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "3077": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "3080": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "3081": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "3087": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "3106": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "3108": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "3113": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "3116": {
+        "pm": "afc_asian_pm.usm",
+        "ht": "afc_asian_ht.usm",
+        "outro": "afc_asian_outro.usm"
+      },
+      "3176": {
+        "pm": "copa_america_pm.usm",
+        "ht": "copa_america_ht.usm",
+        "outro": "copa_america_outro.usm"
+      },
+      "4098": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "4099": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "4101": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "4104": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "4105": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "4111": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "4130": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "4132": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "4137": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "4140": {
+        "pm": "afc_asian_pm.usm",
+        "ht": "afc_asian_ht.usm",
+        "outro": "afc_asian_outro.usm"
+      },
+      "5122": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "5123": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "5125": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "5129": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "5135": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "5154": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "5156": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "5161": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "6146": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "6147": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "6149": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "6153": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "6159": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "6178": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "6180": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "6185": {
+        "pm": [
+          "euro24_pm_1.usm",
+          "euro24_pm_2.usm",
+          "euro24_pm_3.usm"
+        ],
+        "ht": "euro24_ht.usm",
+        "outro": "euro24_outro.usm"
+      },
+      "7170": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "7171": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "7173": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "7177": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "7183": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "7202": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "7204": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "8194": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "8195": {
+        "pm": ["ucl_pm_1.usm", "ucl_pm_2.usm"],
+        "ht": ["ucl_ht_1.usm", "ucl_ht_2.usm"],
+        "outro": ["ucl_outro_1.usm", "ucl_outro_2.usm"]
+      },
+      "8197": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "8201": {
+        "pm": "copa_lib_pm.usm",
+        "ht": "copa_lib_ht.usm",
+        "outro": "copa_lib_outro.usm"
+      },
+      "8207": {
+        "pm": "afc_cl_pm.usm",
+        "ht": "afc_cl_ht.usm",
+        "outro": "afc_cl_outro.usm"
+      },
+      "8226": {
+        "pm": [
+          "wc26_pm_1.usm",
+          "wc26_pm_2.usm",
+          "wc26_pm_3.usm",
+          "wc26_pm_4.usm"
+        ],
+        "ht": [
+          "wc26_ht_1.usm",
+          "wc26_ht_2.usm"
+        ],
+        "outro": [
+          "wc26_outro_1.usm",
+          "wc26_outro_2.usm",
+          "wc26_outro_3.usm",
+          "wc26_outro_4.usm"
+        ]
+      },
+      "8228": {
+        "pm": "euro_qual_pm.usm",
+        "ht": "euro_qual_ht.usm",
+        "outro": "euro_qual_outro.usm"
+      },
+      "9221": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "10245": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "11269": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      },
+      "12293": {
+        "pm": "uel_pm.usm",
+        "ht": "uel_ht.usm",
+        "outro": "uel_outro.usm"
+      }
+    }
+  }
+}

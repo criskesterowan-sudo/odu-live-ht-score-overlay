@@ -1,0 +1,39 @@
+ODU EUROPEAN PUNDITS - TEST BUILD
+
+This update adds random Champions League and Europa League pundit videos
+at half-time and full-time, with the live score card. The supplied clips
+are silent. Champions League half-time uses three combined videos;
+full-time uses two combined videos for each competition. Europa League
+half-time uses three short videos looped to ten seconds.
+
+INSTALL BOTH DOWNLOADS
+
+1. Close the game and Sider. Back up these files:
+   SiderAddons\content\IntroServer\matchmovie.json
+   SiderAddons\modules\odu_live_ht_score_overlay.lua
+   SiderAddons\modules\odu_live_ft_score_overlay.lua
+2. The supplied matchmovie.json is based on the version provided for this
+   update. If your copy has changed since then, do not overwrite it:
+   copy only the "ht" and "outro" settings for competitions 2, 3, 4,
+   5 and 6 into your current file. Keep all other values.
+3. Extract BOTH ZIPs into SiderAddons, merging folders. If your
+   matchmovie.json is unchanged, replace it and the two backed-up score
+   modules when asked. No DLL is included or replaced.
+4. Keep your existing Replay_V2.lua, ReplayEnd_V2.lua,
+   competition_coverage.lua, odu_match_flow_test.lua, score renderer,
+   club badge assets and their existing sider.ini entries. Do not enable
+   another copy of a module.
+5. Test a Champions League match and a Europa League match through both
+   breaks without skipping the videos. Verify the video, club names,
+   score and any available badges. The game has not yet been tested with
+   these files; a missing club badge is simply omitted.
+
+The score card is requested for eight seconds shortly after the half-time
+video starts, and at the full-time video request. Timing, rendering over
+video, extra time and penalties require in-game confirmation. Existing
+domestic league timing is unchanged.
+
+ROLLBACK
+
+Close the game and Sider. Restore the three backed-up files. Remove only
+the new odu_ucl_* and odu_uel_* USM videos if no longer needed.
