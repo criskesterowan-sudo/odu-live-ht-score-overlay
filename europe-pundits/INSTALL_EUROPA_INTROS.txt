@@ -1,0 +1,25 @@
+ODU EUROPA PUNDITS - RESTORED INTROS TEST
+
+The supplied original Europa half-time and full-time intros now play
+before the pundit clips. Original intro audio is retained; the pundits
+are silent. The live score card is requested after the intro.
+
+1. Close the game and Sider. Back up these files:
+   SiderAddons\content\IntroServer\matchmovie.json
+   SiderAddons\modules\odu_live_ht_score_overlay.lua
+   SiderAddons\modules\odu_live_ft_score_overlay.lua
+2. Extract this ZIP into SiderAddons and merge folders. Replace the three
+   files above only after backing them up. Five new video files are added;
+   the original uel_ht.usm, uel_outro.usm and earlier test videos are not
+   replaced. No DLL is included.
+3. The included matchmovie.json is based on the version supplied on
+   December 21 plus the European pundit ID update. If your configuration
+   has changed since, do not overwrite it. Instead, copy only the "ht" and
+   "outro" settings for competitions 5, 6 and 1029 from this ZIP's
+   matchmovie.json into your existing file, leaving all other settings.
+4. Play a Europa League match through both breaks. Confirm the original
+   intros, the pundit videos and the live score appear in order. The video
+   format and card timing still need in-game verification.
+
+To undo the update, close the game and Sider, then restore the three
+backed-up files. The five new odu_uel_*_intro.usm files can be removed.

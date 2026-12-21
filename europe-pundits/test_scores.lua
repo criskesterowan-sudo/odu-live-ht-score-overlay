@@ -123,4 +123,36 @@ snapshot_ready = true
 m.display_frame(ctx)
 assert(shown == 0, "expired video request must not show a late score")
 
+for _, tid in ipairs({5, 6, 1029}) do
+    for _, phase in ipairs({"ht", "ft"}) do
+        m, ctx = setup(phase, tid)
+        local event = phase == "ht" and "matchprehalftime.json" or "matchstatsresult.json"
+        m.make_key(ctx, "common\\script\\flow\\match\\" .. event)
+        local callback = phase == "ht" and ctx.odu_ht_video_request_probe or ctx.odu_ft_video_request
+        callback("movie\\intro\\odu_uel_" .. phase .. "_1_intro", 1)
+        tick = 6499
+        m.display_frame(ctx)
+        assert(shown == 0, "score must not cover the Europa intro")
+        tick = 6500
+        m.display_frame(ctx)
+        assert(shown == 1 and last_score[3] == "2 - 1")
+        m.display_frame(ctx)
+        assert(shown == 1, "score must only show once")
+    end
+end
+
+for _, phase in ipairs({"ht", "ft"}) do
+    m, ctx = setup(phase, 1029)
+    local event = phase == "ht" and "matchprehalftime.json" or "matchstatsresult.json"
+    m.make_key(ctx, "common\\script\\flow\\match\\" .. event)
+    snapshot_ready = false
+    local callback = phase == "ht" and ctx.odu_ht_video_request_probe or ctx.odu_ft_video_request
+    callback("movie\\intro\\odu_uel_" .. phase .. "_1_intro", 1)
+    tick = 14501
+    m.display_frame(ctx)
+    snapshot_ready = true
+    m.display_frame(ctx)
+    assert(shown == 0, "expired Europa intro request must not show a late score")
+end
+
 print("European score flow tests passed")

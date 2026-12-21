@@ -1,7 +1,7 @@
-local m = { version = "0.8.1-europe-id-test" }
+local m = { version = "0.8.2-europa-intro-test" }
 
 local root, renderer, kernel
-local signature, final_at, video_at, snapshot, video_clip
+local signature, final_at, video_at, snapshot, video_clip, video_delay
 local finished, shown = false, false
 local duration_ms, timeout_ms, video_window_ms = 8000, 180000, 8000
 local status = "Waiting for full-time"
@@ -12,7 +12,7 @@ end
 
 local function reset_match()
     if shown and renderer then renderer.odu_ft_score_hide() end
-    final_at, video_at, snapshot, video_clip = nil, nil, nil, nil
+    final_at, video_at, snapshot, video_clip, video_delay = nil, nil, nil, nil, nil
     finished, shown = false, false
     status = "Waiting for full-time"
 end
@@ -177,13 +177,13 @@ function m.display_frame(ctx)
         end
         snapshot = ctx.odu_flow_consume("final", "odu-live-ft-score-overlay-v1")
     end
-    if video_at and now() - video_at > video_window_ms then
+    if video_at and now() - video_at > video_delay + video_window_ms then
         status = "Full-time video request expired before score was ready"
         say(status)
         finished = true
         return
     end
-    if snapshot and video_at then
+    if snapshot and video_at and now() - video_at >= video_delay then
         finished = true
         show_score(ctx, now() - video_at)
     end
@@ -239,6 +239,8 @@ function m.init(ctx)
         if not final_at or finished or video_at or type(clip) ~= "string" then return end
         local normalized = clip:lower():gsub("/", "\\")
         local tid = tonumber(ctx.tournament_id)
+        local europa_intro = (tid == 5 or tid == 6 or tid == 1029)
+            and normalized:match("^movie\\intro\\odu_uel_ft_[12]_intro$")
         local supported_clip = normalized == "movie\\intro\\la_liga_ft_1"
             or normalized == "movie\\intro\\la_liga_ft_2"
             or normalized == "movie\\intro\\epl_ft_1"
@@ -254,8 +256,10 @@ function m.init(ctx)
                 and normalized:match("^movie\\intro\\odu_ucl_ft_[12]$"))
             or ((tid == 5 or tid == 6 or tid == 1029)
                 and normalized:match("^movie\\intro\\odu_uel_ft_[12]$"))
+            or europa_intro
         if not supported_clip then return end
         video_at, video_clip = now(), normalized
+        video_delay = europa_intro and 6500 or 0
         say(string.format("video request #%d for %s at %d ms after final flow",
             count, video_clip, video_at - final_at))
     end

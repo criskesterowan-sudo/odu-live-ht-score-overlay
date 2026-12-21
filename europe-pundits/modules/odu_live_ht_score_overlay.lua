@@ -1,4 +1,4 @@
-local m = { version = "0.4.1-europe-id-test" }
+local m = { version = "0.4.2-europa-intro-test" }
 
 local root, renderer, kernel
 local match_signature
@@ -7,7 +7,7 @@ local status = "Waiting for half-time"
 local delay_ms, duration_ms = 22000, 8000
 local hook_initialized, hook_failed, waiting_logged = false, false, false
 local last_video_probe_at
-local europe_video_at
+local europe_video_at, europe_video_delay
 
 local function european_competition(tid)
     return tid == 2 or tid == 3 or tid == 4 or tid == 5 or tid == 6
@@ -22,7 +22,7 @@ local function reset_match()
     if shown and renderer then renderer.odu_ht_score_hide() end
     half_seen, snapshot, half_at, shown = false, nil, nil, false
     last_video_probe_at = nil
-    europe_video_at = nil
+    europe_video_at, europe_video_delay = nil, nil
     status = "Waiting for half-time"
 end
 
@@ -166,7 +166,9 @@ local function show_score(ctx, elapsed)
     shown = true
     status = string.format("%s %d-%d %s; score-only card requested",
         home.name, home_score, away_score, away.name)
-    say(status .. string.format(" at %d ms after halftime flow for %d ms", elapsed, duration_ms))
+    local timing = european_competition(tonumber(ctx.tournament_id))
+        and "video request" or "halftime flow"
+    say(status .. string.format(" at %d ms after %s for %d ms", elapsed, timing, duration_ms))
 end
 
 function m.set_teams(ctx, home, away)
@@ -216,11 +218,12 @@ function m.display_frame(ctx)
             status = "European half-time video or snapshot timed out"
             say(status)
             half_seen = false
-        elseif europe_video_at and now() - europe_video_at > 8000 then
+        elseif europe_video_at and now() - europe_video_at >
+            (europe_video_delay == 6500 and 14500 or 8000) then
             status = "European half-time video request expired before score was ready"
             say(status)
             half_seen = false
-        elseif snapshot and europe_video_at and now() - europe_video_at >= 1000 then
+        elseif snapshot and europe_video_at and now() - europe_video_at >= europe_video_delay then
             show_score(ctx, now() - europe_video_at)
         end
     elseif snapshot and elapsed >= delay_ms then
@@ -264,12 +267,16 @@ function m.init(ctx)
         if not half_seen or not half_at or type(clip) ~= "string" then return end
         local normalized = clip:lower():gsub("/", "\\")
         local tid = tonumber(ctx.tournament_id)
+        local europa_intro = (tid == 5 or tid == 6 or tid == 1029)
+            and normalized:match("^movie\\intro\\odu_uel_ht_[123]_intro$")
         if ((tid == 2 or tid == 3 or tid == 4 or tid == 1026 or tid == 1027)
                 and normalized:match("^movie\\intro\\odu_ucl_ht_[123]$")
             or (tid == 5 or tid == 6 or tid == 1029)
-                and normalized:match("^movie\\intro\\odu_uel_ht_[123]$"))
+                and normalized:match("^movie\\intro\\odu_uel_ht_[123]$")
+            or europa_intro)
             and not europe_video_at then
             europe_video_at = now()
+            europe_video_delay = europa_intro and 6500 or 1000
             say(string.format("European video request #%d for %s", count, normalized))
             return
         end
