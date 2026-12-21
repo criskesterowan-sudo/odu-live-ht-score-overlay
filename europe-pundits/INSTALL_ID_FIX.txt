@@ -1,0 +1,22 @@
+ODU EUROPE PUNDIT - COMPETITION ID TEST FIX
+
+The earlier package did not recognize IDs 1026, 1027 and 1029 in your
+configuration. The game log confirmed Champions League ID 1026. This
+update changes the European video mappings and score modules to include
+those IDs. It is not a fix for the reported crash, whose cause is unknown.
+
+1. Close the game and Sider. Back up these files:
+   content\IntroServer\matchmovie.json
+   modules\odu_live_ht_score_overlay.lua
+   modules\odu_live_ft_score_overlay.lua
+2. Keep the videos from the original Champions and Europa ZIP downloads.
+   This update includes no videos or DLLs.
+3. Extract this ZIP into SiderAddons and replace the three backed-up
+   files. The matchmovie.json is based on the version supplied on
+   December 21. If you have made other changes since, copy only the
+   "ht" and "outro" settings for competition IDs 2, 3, 4, 5, 6, 1026,
+   1027 and 1029 into your current file instead of overwriting it.
+4. Play a Champions League match through half-time and full-time to test.
+   The converted videos and score timing have not been verified in-game.
+   If anything goes wrong, close the game and Sider and restore the three
+   files from your backup. Share sider.log and the point where it failed.

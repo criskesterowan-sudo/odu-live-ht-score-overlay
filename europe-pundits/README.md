@@ -4,7 +4,9 @@
 installation, and a crash was reported after an EPL video. The cause of
 the crash is not established. Restore the backed-up configuration and
 score modules while investigating; do not assume the ID correction fixes
-the crash. The original ZIPs still contain the initial version.
+the crash. The original ZIPs still contain the initial version. The
+separate `ODU_Europe_Pundits_ID_Fix.zip` contains the ID correction and
+its installation instructions.
 
 The original test required both `ODU_Champions_Pundits_Test.zip` and
 `ODU_Europa_Pundits_Videos.zip` as described in
