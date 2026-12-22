@@ -6,6 +6,8 @@ Because Your Match Isn't The Only Match Happening
 
 Created by: ODUGAMES
 
+For a shorter overview, see ODU_MATCHDAY_LIVE_2.0_QUICK_START.txt.
+
 
 START HERE - CHOOSE WHAT TO INSTALL
 ==============================================================================

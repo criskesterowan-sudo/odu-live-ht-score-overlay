@@ -1,0 +1,74 @@
+ODU MATCHDAY LIVE 2.0 - QUICK START
+For SP Football Life 2027 and PES 2021
+Created by ODUGAMES
+
+This is the short guide. For full file lists, module order, video mappings,
+save handling, add-on options and rollback steps, see
+ODU_MATCHDAY_LIVE_2.0_README.txt.
+
+CHOOSE YOUR INSTALL
+
+FULL PACKAGE
+Goal Rush, domestic tables and manager cards, scorer cards, Chronicle,
+Match Story/form cards, studio loading pictures, and domestic plus
+Champions League/Europa League pundit videos with score cards.
+
+FORM CARD ONLY
+For an existing compatible ODU setup. Requires Match Story files and its
+recorded match history; it is not a standalone feature.
+
+PUNDITS, SCORE CARDS AND MANAGERS - NO TABLES
+Separate add-on for users with the matching compatible ODU Goal Rush and
+IntroServer V2 setup. Do not combine its manager module with the full
+package's multi-league module.
+
+STUDIO INTRO ONLY
+Adds domestic-league loading pictures and music to a compatible IntroServer
+setup.
+
+BEFORE INSTALLING
+
+1. Close the game and Sider.
+2. Back up sider.ini, any files being replaced, IntroServer's
+   content\IntroServer\matchmovie.json, table/story saves and Chronicle
+   history.
+3. Extract the selected package into SiderAddons and merge folders. Never
+   replace the whole sider.ini; add only missing module lines.
+4. Ensure sider.ini has:
+
+   livecpk.enabled = 1
+   match-stats.enabled = 1
+   lua.enabled = 1
+   luajit.ext.enabled = 1
+
+   Pundit/studio installs also need:
+   cpk.root = ".\livecpk\IntroServer"
+
+5. Add the module lines listed for your option in the full README. Keep
+   the specified load order and do not load both old and V2 Replay modules.
+6. For pundit videos, copy the supplied USMs and update only the matching
+   "ht" and "outro" values in your existing matchmovie.json. Keep your
+   existing "pm" values and all unrelated competitions. European competition
+   IDs differ between databases; use the matching entries already present.
+7. Restart Sider and the game, then test the features you installed.
+
+WHAT TO EXPECT
+
+- The five domestic leagues have improved league/club-colour manager-card
+  artwork. Premier League pair cards have HOME/AWAY labels.
+- In the quieter-table version, tables appear around kickoff, halftime and
+  full-time. Goals do not trigger table popups, but simulated results still
+  update standings in the background. Timing can vary.
+- Scorer cards, Match Story/form cards and Chronicle use their associated
+  modules and saved history. Existing saves do not contain recoverable old
+  individual scores; new history builds as matches are recorded.
+- European pundit clips include score overlays. Europa League videos play
+  the original Europa intro before the pundits.
+- Champions League and Europa League simulated tables are disabled by
+  default. Keep champions_league = 0 and europa_league = 0 in
+  odu_europe_tables.ini.
+- FanPulse is a separate standalone mod and is not included.
+
+Keep your personal matches.txt, table/story saves and backups out of public
+packages. If installation causes a problem, close the game and Sider and
+restore your backups.
