@@ -37,6 +37,8 @@ you replace, your league table/story saves and Chronicle history.
 Merge the supplied folders into SiderAddons. Do not replace your whole
 sider.ini. Add only missing module lines.
 
+FanPulse is not included; it is a separate standalone mod.
+
 
 WHAT'S IN 2.0
 ==============================================================================
@@ -47,20 +49,24 @@ missed penalties, injuries and halftime/full-time reports.
 
 LEAGUE TABLES AND MANAGER CARDS
 The Premier League, La Liga, Serie A, Bundesliga and Ligue 1 have
-league-themed manager cards and simulated tables.
+league-themed manager cards and simulated tables. The improved manager
+card artwork uses rounded league-colour and club-colour bands. Premier
+League pair cards also show HOME and AWAY labels.
 
 TABLE-FREQUENCY ADJUSTMENT
-For La Liga, Serie A, Bundesliga and Ligue 1, the table is shown at kickoff,
-when either team in your match scores, at halftime and at full-time.
-Simulated match results still update standings in the background, but a
-Goal Rush goal in another simulated match does not trigger a table popup.
-Premier League table timing is separate.
+In the newer quieter-table version, tables appear around kickoff, halftime
+and full-time. Goals no longer trigger table popups; simulated results
+continue updating standings in the background. The opening table appears
+around the first minute after kickoff. Timing can vary.
 
 GOAL-SCORER CARDS
 Displays the scorer, club, goal minute and confirmed match goal count, with
 available club badges and player portraits. Champions League and Europa
 League goal-scorer designs are included. European simulated tables are
 disabled by default. Own-goal cards are not supported.
+An optional compact scorer test reduces the card to 60% of its original
+width and height. It is a separate test renderer, not a confirmed part of
+every package, and has not been verified in-game.
 
 MATCHDAY CHRONICLE
 Records matches you play and builds club history. The updated version waits
@@ -81,9 +87,13 @@ Shows a league-themed studio picture, fixture names, available club badges
 and league music before the stadium intro for the five domestic leagues.
 
 PUNDIT VIDEOS AND SCORE CARDS
-Random halftime and full-time pundit videos with actual score cards for the
-five domestic leagues. The same video may play in consecutive matches;
-some clips are intentionally muted.
+Random halftime and full-time pundit videos with live score cards for the
+five domestic leagues, Champions League and Europa League. Cards show the
+match score, club names and available badges. European score cards are
+timed to the selected video; the Europa intro plays before the pundits.
+The same video may play in consecutive matches; some clips are muted.
+The updated European videos and score modules must be included in the
+package. Cup endings, extra time and penalties need further verification.
 
 
 OPTION A - COMPLETE PACKAGE: FILES AND DESTINATIONS
@@ -237,7 +247,8 @@ together with ReplayEnd_V2.lua. Leave old whistle guards, probes,
 diagnostics and the experimental voice module disabled.
 
 6. Follow the section "PUNDIT VIDEO SETTINGS - STEP BY STEP" below to
-   update the five leagues in your existing matchmovie.json.
+   update the domestic leagues and European competitions in your existing
+   matchmovie.json.
 
 7. Restart Sider and the game.
 
@@ -302,8 +313,8 @@ SiderAddons\content\odu_goal_scorer\club_badges\
 
 VIDEOS AND CONFIGURATION:
 
-Follow "PUNDIT VIDEO SETTINGS - STEP BY STEP" below. It lists every video,
-the folder to copy them into, and the exact settings for all five leagues.
+Follow "PUNDIT VIDEO SETTINGS - STEP BY STEP" below. It lists the videos,
+their destination and settings for the domestic leagues and Europe.
 
 Add these module lines if missing:
 
@@ -369,6 +380,20 @@ Bundesliga:
   bundesliga_ft_1.usm
   bundesliga_ft_2.usm
 
+Champions League:
+  odu_ucl_ht_1.usm
+  odu_ucl_ht_2.usm
+  odu_ucl_ht_3.usm
+  odu_ucl_ft_1.usm
+  odu_ucl_ft_2.usm
+
+Europa League:
+  odu_uel_ht_1_intro.usm
+  odu_uel_ht_2_intro.usm
+  odu_uel_ht_3_intro.usm
+  odu_uel_ft_1_intro.usm
+  odu_uel_ft_2_intro.usm
+
 Check that every filename is exactly as shown, including .usm. The La Liga
 first halftime clip is la_liga_ht_1_rebuilt.usm, not the old version.
 If you already have files with the same names, back them up before replacing
@@ -410,6 +435,21 @@ BUNDESLIGA - FIND "50": {
 
         "ht": ["bundesliga_ht_1.usm", "bundesliga_ht_2.usm"],
         "outro": ["bundesliga_ft_1.usm", "bundesliga_ft_2.usm"]
+
+CHAMPIONS LEAGUE - USE FOR EXISTING "2", "3", "4", "1026" AND "1027":
+
+        "ht": ["odu_ucl_ht_1.usm", "odu_ucl_ht_2.usm", "odu_ucl_ht_3.usm"],
+        "outro": ["odu_ucl_ft_1.usm", "odu_ucl_ft_2.usm"]
+
+EUROPA LEAGUE - USE FOR EXISTING "5", "6" AND "1029":
+
+        "ht": ["odu_uel_ht_1_intro.usm", "odu_uel_ht_2_intro.usm", "odu_uel_ht_3_intro.usm"],
+        "outro": ["odu_uel_ft_1_intro.usm", "odu_uel_ft_2_intro.usm"]
+
+Competition IDs depend on the database; change only the matching entries
+already present. The Europa clips include the original Europa intros
+before the pundits and use updated score-overlay modules. They do not
+replace your original uel_ht.usm or uel_outro.usm files.
 
 STEP 4 - CHECK COMMAS AND BRACKETS
 
